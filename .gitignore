@@ -1,0 +1,16 @@
+# Derleme çıktıları
+*.class
+out/
+bin/
+
+# IDE dosyaları ve klasörleri
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+
+# Sistem ve geçici dosyalar
+*.log
+.DS_Store
+Thumbs.db
