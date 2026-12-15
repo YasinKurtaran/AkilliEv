@@ -1,12 +1,15 @@
 /**
- * 4. Kişi Görevi (İskelet)
- * Yetkisiz bir işlem yapılmak istendiğinde fırlatılacak özel istisna sınıfı.
+ * Kullanıcının rolüne göre yetkisi olmayan bir işlemi
+ * gerçekleştirmeye çalışması durumunda fırlatılan özel sınıftır.
  */
 public class YetkisizIslemException extends Exception {
 
+    /**
+     * Hata mesajı ile YetkisizIslemException nesnesi oluşturur.
+     *
+     * @param mesaj Hatayı açıklayan mesaj
+     */
     public YetkisizIslemException(String mesaj) {
         super(mesaj);
     }
-
-    // TODO: 4. Kişi - Gerekirse ek kurucu metotlar (ör. Throwable cause alan) ve özel alanlar ekleyin.
 }
