@@ -10,8 +10,8 @@
 └── src/
     ├── SmartDevice.java            # 1. Kişi (Tamamlandı)
     ├── SmartLight.java             # 1. Kişi (Tamamlandı)
-    ├── Thermostat.java             # 2. Kişi (İskelet)
-    ├── SecurityCamera.java         # 2. Kişi (İskelet)
+    ├── Thermostat.java             # 2. Kişi (Tamamlandı)
+    ├── SecurityCamera.java         # 2. Kişi (Tamamlandı)
     ├── Room.java                   # 3. Kişi (Tamamlandı)
     ├── User.java                   # 4. Kişi (Tamamlandı)
     ├── YetkisizIslemException.java # 4. Kişi (Tamamlandı)
@@ -24,7 +24,7 @@
 | Ekip Üyesi | Sorumlu Olduğu Dosyalar | Durum |
 | :--- | :--- | :--- |
 | **1. Kişi** | `SmartDevice.java`, `SmartLight.java` | Tamamlandı |
-| **2. Kişi** | `Thermostat.java`, `SecurityCamera.java` | İskelet |
+| **2. Kişi** | `Thermostat.java`, `SecurityCamera.java` | Tamamlandı |
 | **3. Kişi** | `Room.java` (içinde `RoomSensor` inner class) | Tamamlandı |
 | **4. Kişi** | `User.java`, `YetkisizIslemException.java`, `GecersizDegerException.java` | Tamamlandı |
 | **5. Kişi** | `Main.java` | İskelet |
