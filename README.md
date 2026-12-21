@@ -1,6 +1,5 @@
 # Akıllı Ev Sistemi (Smart Home System)
 
-Java Nesne Yönelimli Programlama (OOP) prensipleri kullanılarak 5 kişilik ekip için hazırlanmış **Akıllı Ev Sistemi** proje iskeleti.
 
 ## Klasör ve Dosya Yapısı
 
@@ -9,14 +8,14 @@ Java Nesne Yönelimli Programlama (OOP) prensipleri kullanılarak 5 kişilik eki
 ├── .gitignore
 ├── README.md
 └── src/
-    ├── SmartDevice.java            # 1. Kişi (İskelet)
-    ├── SmartLight.java             # 1. Kişi (İskelet)
+    ├── SmartDevice.java            # 1. Kişi (Tamamlandı)
+    ├── SmartLight.java             # 1. Kişi (Tamamlandı)
     ├── Thermostat.java             # 2. Kişi (İskelet)
     ├── SecurityCamera.java         # 2. Kişi (İskelet)
-    ├── Room.java                   # 3. Kişi (Tam Kod + RoomSensor inner class)
-    ├── User.java                   # 4. Kişi (İskelet)
-    ├── YetkisizIslemException.java # 4. Kişi (İskelet)
-    ├── GecersizDegerException.java # 4. Kişi (İskelet)
+    ├── Room.java                   # 3. Kişi (Tamamlandı)
+    ├── User.java                   # 4. Kişi (Tamamlandı)
+    ├── YetkisizIslemException.java # 4. Kişi (Tamamlandı)
+    ├── GecersizDegerException.java # 4. Kişi (Tamamlandı)
     └── Main.java                   # 5. Kişi (İskelet)
 ```
 
@@ -24,10 +23,10 @@ Java Nesne Yönelimli Programlama (OOP) prensipleri kullanılarak 5 kişilik eki
 
 | Ekip Üyesi | Sorumlu Olduğu Dosyalar | Durum |
 | :--- | :--- | :--- |
-| **1. Kişi** | `SmartDevice.java`, `SmartLight.java` | İskelet |
+| **1. Kişi** | `SmartDevice.java`, `SmartLight.java` | Tamamlandı |
 | **2. Kişi** | `Thermostat.java`, `SecurityCamera.java` | İskelet |
 | **3. Kişi** | `Room.java` (içinde `RoomSensor` inner class) | Tamamlandı |
-| **4. Kişi** | `User.java`, `YetkisizIslemException.java`, `GecersizDegerException.java` | İskelet |
+| **4. Kişi** | `User.java`, `YetkisizIslemException.java`, `GecersizDegerException.java` | Tamamlandı |
 | **5. Kişi** | `Main.java` | İskelet |
 
 ## Derleme ve Çalıştırma
