@@ -1,46 +1,70 @@
-/**
- * 1. Kişi Görevi (İskelet)
- * Tüm akıllı ev cihazlarının türetileceği soyut (abstract) temel sınıf.
- */
 public abstract class SmartDevice {
-    protected String cihazAdi;
-    protected boolean acikMi;
-    protected double gucTuketimi; // Watt cinsinden
+    private String ad;
+    private boolean durum;
+    private double watt;
 
-    public SmartDevice(String cihazAdi, double gucTuketimi) {
-        this.cihazAdi = cihazAdi;
-        this.gucTuketimi = gucTuketimi;
-        this.acikMi = false; // Varsayılan olarak cihaz kapalı başlar
+    public SmartDevice(String ad, double watt) {
+        this(ad, false, watt);
+    }
+
+    public SmartDevice(String ad, boolean durum, double watt) {
+        this.ad = (ad != null && !ad.isBlank()) ? ad.trim() : "Adsız Cihaz";
+        this.durum = durum;
+        this.watt = Math.max(0.0, watt);
+    }
+
+    public String cihazTuru() {
+        return getClass().getSimpleName();
     }
 
     public void ac() {
-        this.acikMi = true;
-        System.out.println(cihazAdi + " açıldı.");
+        this.durum = true;
+        System.out.println(ad + " açıldı.");
+    }
+
+    public void ac(int dk) {
+        this.durum = true;
+        System.out.println(ad + " " + dk + " dakika süreyle açıldı.");
     }
 
     public void kapat() {
-        this.acikMi = false;
-        System.out.println(cihazAdi + " kapatıldı.");
+        this.durum = false;
+        System.out.println(ad + " kapatıldı.");
+    }
+
+    public double tuketimHesapla(int saat) {
+        if (!durum || saat <= 0) {
+            return 0.0;
+        }
+        return watt * saat;
+    }
+
+    public double anlikTuketimHesapla() {
+        return tuketimHesapla(1);
     }
 
     public String getCihazAdi() {
-        return cihazAdi;
+        return ad;
+    }
+
+    public String getAd() {
+        return ad;
     }
 
     public boolean isAcikMi() {
-        return acikMi;
+        return durum;
     }
 
-    public double getGucTuketimi() {
-        return gucTuketimi;
+    public boolean getDurum() {
+        return durum;
     }
 
-    // TODO: 1. Kişi - Alt sınıfların kendine özgü güç tüketimi hesaplaması için bu metodu genişletebilirsiniz.
-    public abstract double anlikTuketimHesapla();
+    public double getWatt() {
+        return watt;
+    }
 
-    // TODO: 1. Kişi - Cihaz bilgilerini biçimlendiren toString() veya durumRaporu() metotlarını detaylandırın.
     @Override
     public String toString() {
-        return cihazAdi + " [Durum: " + (acikMi ? "Açık" : "Kapalı") + ", Anlık Tüketim: " + anlikTuketimHesapla() + " W]";
+        return cihazTuru() + " | " + ad + " | " + (durum ? "Açık" : "Kapalı") + " | " + watt + " W";
     }
 }
