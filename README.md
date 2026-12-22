@@ -16,7 +16,7 @@
     ├── User.java                   # 4. Kişi (Tamamlandı)
     ├── YetkisizIslemException.java # 4. Kişi (Tamamlandı)
     ├── GecersizDegerException.java # 4. Kişi (Tamamlandı)
-    └── Main.java                   # 5. Kişi (İskelet)
+    └── Main.java                   # 5. Kişi (Tamamlandı)
 ```
 
 ## Ekip Görev Dağılımı
@@ -27,7 +27,7 @@
 | **2. Kişi** | `Thermostat.java`, `SecurityCamera.java` | Tamamlandı |
 | **3. Kişi** | `Room.java` (içinde `RoomSensor` inner class) | Tamamlandı |
 | **4. Kişi** | `User.java`, `YetkisizIslemException.java`, `GecersizDegerException.java` | Tamamlandı |
-| **5. Kişi** | `Main.java` | İskelet |
+| **5. Kişi** | `Main.java` | Tamamlandı |
 
 ## Derleme ve Çalıştırma
 
